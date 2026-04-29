@@ -2,7 +2,7 @@
 ;; (https://github.com/auto-complete/auto-complete) and ocp-index
 
 (provide 'ocp-index)
-(require 'cl)
+(require 'cl-lib)
 
 ;; Customize defs
 
