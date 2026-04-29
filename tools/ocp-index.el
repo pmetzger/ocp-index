@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; auto-completion for ocaml using auto-complete
 ;; (https://github.com/auto-complete/auto-complete) and ocp-index
 
